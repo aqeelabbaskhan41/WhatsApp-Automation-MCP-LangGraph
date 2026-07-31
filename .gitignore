@@ -1,0 +1,35 @@
+# Secrets & local env
+.env
+.env.local
+*.pem
+
+# Nested / backup git metadata (do not publish)
+.git.bak-upstream/
+**/.git.bak-upstream/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+
+# WhatsApp bridge data / binaries
+*.db
+*.exe
+whatsapp.log
+claude_desktop_config.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
